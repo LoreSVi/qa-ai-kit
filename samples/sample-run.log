@@ -1,0 +1,7 @@
+[2026-12-31 09:00:01] INFO  Starting Playwright suite (12 tests)
+[2026-12-31 09:00:04] INFO  PASS login.spec.ts - valid credentials
+[2026-12-31 09:00:09] ERROR FAIL quote.spec.ts - Timeout 5000ms exceeded waiting for selector #submit-quote
+[2026-12-31 09:00:09] INFO  Screenshot saved: test-results/quote-fail.png
+[2026-12-31 09:00:12] WARN  Slow response on POST /api/quotes (2450ms)
+[2026-12-31 09:00:15] ERROR Exception: TypeError: Cannot read properties of undefined (reading 'total')
+[2026-12-31 09:00:16] INFO  Finished: 10 passed, 2 failed
