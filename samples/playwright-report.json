@@ -1,0 +1,28 @@
+{
+  "suite": "checkout-and-quotes",
+  "durationMs": 18420,
+  "results": [
+    {
+      "test": "login with valid credentials",
+      "status": "passed",
+      "durationMs": 1200
+    },
+    {
+      "test": "submit quote form",
+      "status": "failed",
+      "durationMs": 5400,
+      "error": "Timeout 5000ms exceeded waiting for #submit-quote"
+    },
+    {
+      "test": "recalculate quote total",
+      "status": "flaky",
+      "durationMs": 3900,
+      "error": "Transient 502 on POST /api/quotes"
+    },
+    {
+      "test": "export pdf summary",
+      "status": "skipped",
+      "durationMs": 0
+    }
+  ]
+}
